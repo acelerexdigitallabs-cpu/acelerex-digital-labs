@@ -111,5 +111,19 @@
     "enabled": true,
     "order": 7,
     "status": "beta"
+  },
+  {
+    "id": "com.acelerex.elixirflow",
+    "name": "Elixir Flow",
+    "url": "https://play.google.com/store/apps/details?id=com.acelerex.elixirflow",
+    "icon": "https://acelerexdigitallabs-cpu.github.io/acelerex-digital-labs/icons/elixirflow.png",
+    "banner": "icons/banners/elixirflow-banner.png",
+    "category": "puzzle",
+    "genre": "Puzzle de colores",
+    "accent": "magenta",
+    "desc": "Trasvasá los líquidos de tubo en tubo hasta que cada uno quede de un solo color. Cientos de niveles con dificultad creciente, desafíos diarios, eventos y skins para tus tubos, con tema claro u oscuro.",
+    "enabled": true,
+    "order": 8,
+    "status": "beta"
   }
 ]

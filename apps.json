@@ -19,5 +19,16 @@
     "enabled": true,
     "order": 1,
     "status": "beta"
+  },
+  {
+    "id": "com.acelerex.ghostroute",
+    "name": "GhostRoute",
+    "url": "https://play.google.com/store/apps/details?id=com.acelerex.ghostroute",
+    "icon": "https://acelerexdigitallabs-cpu.github.io/acelerex-digital-labs/icons/ghostroute.png",
+    "banner": "icons/banners/ghostroute-banner.png",
+    "category": "navigation",
+    "enabled": true,
+    "order": 2,
+    "status": "beta"
   }
 ]
